@@ -1,0 +1,112 @@
+[{
+  "_id": {
+    "$oid": "68b7e2a45884fb3c75213f92"
+  },
+  "bookId": "123",
+  "bookName": "new book",
+  "author": "yash",
+  "libraryId": "5121",
+  "price": 300,
+  "registerDate": {
+    "$date": "2025-09-03T06:39:32.918Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b7f0ff11f548dc9415c0fa"
+  },
+  "bookId": "124",
+  "bookName": "Agnipankha",
+  "author": "DR.A.P.J abdul kalam",
+  "libraryId": "5121",
+  "price": 250,
+  "registerDate": {
+    "$date": "2025-09-03T07:40:47.971Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b7f1b611f548dc9415c105"
+  },
+  "bookId": "125",
+  "bookName": "Influence People",
+  "author": "S.M.Doe",
+  "libraryId": "5121",
+  "price": 200,
+  "registerDate": {
+    "$date": "2025-09-03T07:43:50.604Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b7f1d811f548dc9415c10a"
+  },
+  "bookId": "126",
+  "bookName": "Can't hurt me",
+  "author": "David goginns",
+  "libraryId": "5121",
+  "price": 350,
+  "registerDate": {
+    "$date": "2025-09-03T07:44:24.228Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b7fad1d6a9e15761c91a55"
+  },
+  "bookId": "127",
+  "bookName": "Harry Potter",
+  "author": "J.K. Rowling",
+  "libraryId": "5121",
+  "price": 400,
+  "registerDate": {
+    "$date": "2025-09-03T08:22:41.898Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b801a08ec4a90a459e232f"
+  },
+  "bookId": "128",
+  "bookName": "Almanak of naval ravikant",
+  "author": "yash",
+  "libraryId": "5121",
+  "price": 200,
+  "registerDate": {
+    "$date": "2025-09-03T08:51:44.500Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b810068e80daa61ad3191d"
+  },
+  "bookId": "129",
+  "bookName": "old book 43",
+  "author": "unknown",
+  "libraryId": "5121",
+  "price": 100,
+  "registerDate": {
+    "$date": "2025-09-03T09:53:10.802Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b81a1bcebb1025bdab7850"
+  },
+  "bookId": "142",
+  "bookName": "gsugsisci",
+  "author": "yash",
+  "libraryId": "5121",
+  "price": 100,
+  "registerDate": {
+    "$date": "2025-09-03T10:36:11.847Z"
+  },
+  "__v": 0
+}]

@@ -1,0 +1,68 @@
+[{
+  "_id": {
+    "$oid": "68b7e419ab46295c53ae9b1f"
+  },
+  "memberId": "1234",
+  "memberName": "Yash Medhane",
+  "libraryId": "5121",
+  "address": "Nashik",
+  "phone": "7058056862",
+  "email": "yashmedhane11@gmail.com",
+  "membershipFee": 2000,
+  "feesPaid": true,
+  "registerDate": {
+    "$date": "2025-09-03T06:45:45.251Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b7eb83951223b482f57ad5"
+  },
+  "memberId": "263",
+  "memberName": "Aniket",
+  "libraryId": "5121",
+  "address": "Nashik",
+  "phone": "9503226862",
+  "email": "aniketmedhane6862@gmail.com",
+  "membershipFee": 2200,
+  "feesPaid": false,
+  "registerDate": {
+    "$date": "2025-09-03T07:17:23.686Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b7f20511f548dc9415c10f"
+  },
+  "memberId": "12345",
+  "memberName": "Sumit",
+  "libraryId": "5121",
+  "address": "Nashik",
+  "phone": "11131313133",
+  "email": "mayurkapase267@gmail.com",
+  "membershipFee": 2800,
+  "feesPaid": true,
+  "registerDate": {
+    "$date": "2025-09-03T07:45:09.926Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68b8025b8ec4a90a459e2344"
+  },
+  "memberId": "12",
+  "memberName": "anu",
+  "libraryId": "5121",
+  "address": "Nashik",
+  "phone": "111313131333",
+  "email": "aniketmedhane6862@gmail.com",
+  "membershipFee": 999,
+  "feesPaid": false,
+  "registerDate": {
+    "$date": "2025-09-03T08:54:51.722Z"
+  },
+  "__v": 0
+}]

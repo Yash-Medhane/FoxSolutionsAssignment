@@ -1,0 +1,17 @@
+[{
+  "_id": {
+    "$oid": "68b7c96393c7c992b3006efe"
+  },
+  "libraryId": "5121",
+  "libraryName": "Fox Solutions Library",
+  "totalBooks": 8,
+  "issuedBooks": 5,
+  "recievedBooks": 10,
+  "overDue": 1,
+  "lost": 2,
+  "lostCleared": 0,
+  "members": 2,
+  "pendigPayments": 3,
+  "clearedPayments": 2,
+  "__v": 0
+}]
